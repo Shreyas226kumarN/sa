@@ -9,7 +9,7 @@ pipeline {
     stages {
         stage('1. Checkout Code') {
             steps {
-                checkout scm
+                checkout sc
             }
         }
 
